@@ -17,7 +17,7 @@
     "dist"
   ],
   "scripts": {
-    "build": "node init && tsup",
+    "build": "tsup",
     "test": "vitest run",
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit",
